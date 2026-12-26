@@ -34,3 +34,20 @@ The table is a hardware benchmark for the actuator. It balances a ball without c
 - Three vertical rack-and-pinion mechanisms driven by MG90S mini servos
 - Kinematic equations of motion derived for the full mechanism
 - Closed-loop control and inverse kinematics implemented in MATLAB, in collaboration with teaching assistants
+
+<p align="center">
+  <img src="images/01-table-overview.png" alt="Camera-free 3-DOF ball-balancing table with three vertical series elastic actuator columns." width="640">
+</p>
+
+#### CAD renders
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="images/02-actuator-columns.png" alt="Front view of the three rack-and-pinion columns, spiral springs and MG90S servo mounts."><br><sub>Front view of the three rack-and-pinion columns, spiral springs and MG90S servo mounts.</sub></td>
+    <td width="50%" valign="top"><img src="images/03-corner-actuator.png" alt="Corner actuator: MG90S servo, helical pinion, rack rod and spiral spring. The top platform is shown transparent."><br><sub>Corner actuator: MG90S servo, helical pinion, rack rod and spiral spring. The top platform is shown transparent.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/04-base-layout.png" alt="Top view through the transparent platform, showing the three servos placed 120° apart."><br><sub>Top view through the transparent platform, showing the three servos placed 120° apart.</sub></td>
+    <td width="50%" valign="top"><img src="images/05-actuator-link.png" alt="Single-piece actuator link with helical rack teeth, a spring-guided shaft and a ball-joint socket."><br><sub>Single-piece actuator link with helical rack teeth, a spring-guided shaft and a ball-joint socket.</sub></td>
+  </tr>
+</table>
